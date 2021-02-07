@@ -1,0 +1,1 @@
+I would like to see how wiki works with Git
